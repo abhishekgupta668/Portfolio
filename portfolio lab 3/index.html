@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abhishek Gupta | Video Editor & Motion Designer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+
+  <!-- 1. HEADER (Flexbox) -->
+  <header class="header">
+    <a href="#top" class="logo">Abhishek<span>.edit</span></a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#workflow">Workflow</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="header-cta">Hire Me</a>
+  </header>
+
+  <main>
+    <!-- 2. HERO SECTION (Flexbox: Left Intro, Right Profile Card) -->
+    <section class="hero fade-in">
+      <div class="hero-text">
+        <span class="pill-tag">Available for Freelance & Creative Projects</span>
+        <h1>
+          Hi, I am Abhishek Gupta <br />
+          <span class="role-animate">Video Editor</span>
+        </h1>
+        <p class="hero-desc">
+          I turn raw footage into high-retention stories, cinematic sequences, and punchy
+          motion graphics using <strong>Adobe Premiere Pro</strong> and
+          <strong>After Effects</strong>. Focused on rhythm, sound design, and visual impact.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore My Projects</a>
+          <a href="#contact" class="btn btn-outline">Start a Project</a>
+        </div>
+
+        <!-- Mini Stats Row (Flexbox) -->
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>Premiere Pro</strong>
+            <span>Mastered</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <strong>After Effects</strong>
+            <span>Mastered</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <strong>100%</strong>
+            <span>Story-Driven Cuts</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="profile-card">
+          <div class="icon-badge" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="64" height="64" fill="none">
+              <rect x="8" y="14" width="48" height="36" rx="8" stroke="currentColor" stroke-width="4" />
+              <polygon points="27,24 27,40 41,32" fill="currentColor" />
+            </svg>
+          </div>
+          <h2>Abhishek Gupta</h2>
+          <p class="profile-role">Video Editor & Motion Designer</p>
+          <p class="profile-sub">
+            Specializing in Reels, YouTube Storytelling, Speed-Ramps & Keyframe Motion.
+          </p>
+          <div class="profile-tags">
+            <span>Premiere Pro</span>
+            <span>After Effects</span>
+            <span>Sound Design</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ABOUT SECTION (CSS Grid: 2 Columns) -->
+    <section id="about" class="section fade-in">
+      <div class="section-header">
+        <p class="section-kicker">Who I Am</p>
+        <h2 class="section-title">About Me</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-main card">
+          <h3>Every Keyframe Tells a Story</h3>
+          <p>
+            Hello! I am <strong>Abhishek Gupta</strong>, a dedicated Video Editor with a strong
+            command over post-production, pacing, and motion graphics. Whether it is a
+            fast-paced short-form reel or a structured long-form video, I focus on keeping
+            viewers hooked from the very first second.
+          </p>
+          <p>
+            With mastery in <strong>Adobe Premiere Pro</strong> and
+            <strong>Adobe After Effects</strong>, I combine clean timeline management,
+            smooth speed-ramps, kinetic typography, and layered sound effects to give every
+            edit a polished, professional finish.
+          </p>
+          <p>
+            Alongside video production, I also build responsive web layouts using HTML5,
+            Flexbox, and CSS Grid to showcase my work cleanly across all devices.
+          </p>
+        </div>
+
+        <div class="about-highlights">
+          <div class="highlight-card">
+            <span class="highlight-num">01</span>
+            <div>
+              <h4>Retention-Focused Pacing</h4>
+              <p>Strategic J-cuts, L-cuts, and visual pattern interrupts that hold attention.</p>
+            </div>
+          </div>
+
+          <div class="highlight-card">
+            <span class="highlight-num">02</span>
+            <div>
+              <h4>Custom Motion Graphics</h4>
+              <p>Smooth keyframe animations, callouts, and kinetic text in After Effects.</p>
+            </div>
+          </div>
+
+          <div class="highlight-card">
+            <span class="highlight-num">03</span>
+            <div>
+              <h4>Crisp Audio & Color</h4>
+              <p>Balanced voiceovers, riser/whoosh SFX layering, and clean color grading.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SKILLS SECTION (CSS Grid: 6 Cards) -->
+    <section id="skills" class="section section-alt fade-in">
+      <div class="section-header">
+        <p class="section-kicker">Core Expertise</p>
+        <h2 class="section-title">My Skills</h2>
+      </div>
+
+      <div class="skills-grid">
+        <article class="card skill-card">
+          <div class="skill-top">
+            <h3>Video Editing</h3>
+            <span class="badge badge-mastered">Mastered</span>
+          </div>
+          <p>
+            End-to-end storytelling, rhythm-based cuts, A-roll/B-roll structuring, and
+            high-retention pacing for digital platforms.
+          </p>
+        </article>
+
+        <article class="card skill-card">
+          <div class="skill-top">
+            <h3>Adobe Premiere Pro</h3>
+            <span class="badge badge-mastered">Mastered</span>
+          </div>
+          <p>
+            Multi-layer timeline editing, adjustment layers, Lumetri color grading, audio
+            mixing, and optimized export workflows.
+          </p>
+        </article>
+
+        <article class="card skill-card">
+          <div class="skill-top">
+            <h3>Adobe After Effects</h3>
+            <span class="badge badge-mastered">Mastered</span>
+          </div>
+          <p>
+            Graph-editor speed ramps, motion tracking, mask transitions, animated typography,
+            and clean visual effects.
+          </p>
+        </article>
+
+        <article class="card skill-card">
+          <div class="skill-top">
+            <h3>Sound Design & SFX</h3>
+            <span class="badge badge-mastered">Mastered</span>
+          </div>
+          <p>
+            Whooshes, risers, ambient beds, beat-syncing, and vocal clarity enhancement for
+            immersive viewing.
+          </p>
+        </article>
+
+        <article class="card skill-card">
+          <div class="skill-top">
+            <h3>Color Grading</h3>
+            <span class="badge">Advanced</span>
+          </div>
+          <p>
+            Skin-tone balancing, mood LUT customization, exposure matching, and cinematic
+            contrast styling.
+          </p>
+        </article>
+
+        <article class="card skill-card">
+          <div class="skill-top">
+            <h3>HTML5 & CSS3</h3>
+            <span class="badge">Intermediate</span>
+          </div>
+          <p>
+            Building modern, responsive personal websites with Flexbox, CSS Grid, relative
+            units, and keyframe animations.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. EDITING WORKFLOW SECTION (CSS Grid: 4 Steps) -->
+    <section id="workflow" class="section fade-in">
+      <div class="section-header">
+        <p class="section-kicker">How I Work</p>
+        <h2 class="section-title">My Editing Workflow</h2>
+      </div>
+
+      <div class="workflow-grid">
+        <div class="card step-card">
+          <span class="step-tag">Step 01</span>
+          <h3>Story & Hook</h3>
+          <p>Reviewing raw clips, selecting best takes, and building a strong 3-second hook.</p>
+        </div>
+
+        <div class="card step-card">
+          <span class="step-tag">Step 02</span>
+          <h3>A-Roll & B-Roll Cut</h3>
+          <p>Tightening pauses in Premiere Pro and layering relevant B-roll for visual flow.</p>
+        </div>
+
+        <div class="card step-card">
+          <span class="step-tag">Step 03</span>
+          <h3>Motion & SFX</h3>
+          <p>Adding After Effects animations, speed-ramps, captions, and layered sound effects.</p>
+        </div>
+
+        <div class="card step-card">
+          <span class="step-tag">Step 04</span>
+          <h3>Color & Final Export</h3>
+          <p>Applying final color grade, audio mastering, and rendering in crisp high bitrate.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PROJECTS SECTION (CSS Grid: 4 Detailed Project Cards) -->
+    <section id="projects" class="section section-alt fade-in">
+      <div class="section-header">
+        <p class="section-kicker">Selected Work</p>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+        <article class="card project-card">
+          <span class="project-cat">Premiere Pro + After Effects</span>
+          <h3>High-Retention Creator Reels</h3>
+          <p>
+            Fast-paced vertical edits engineered for Instagram and YouTube Shorts with
+            animated captions, zoom transitions, and beat-synced SFX.
+          </p>
+          <div class="project-footer">
+            <span>60 FPS • Sound Designed</span>
+            <a href="#contact" class="card-link">Request Sample -></a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <span class="project-cat">Adobe After Effects</span>
+          <h3>Kinetic Typography & Motion Pack</h3>
+          <p>
+            A collection of smooth text reveals, lower-thirds, and graph-edited speed ramps
+            built to elevate tech and educational videos.
+          </p>
+          <div class="project-footer">
+            <span>100% Keyframed • 4K</span>
+            <a href="#contact" class="card-link">Ask Details -></a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <span class="project-cat">Adobe Premiere Pro</span>
+          <h3>Documentary & Storytelling Edit</h3>
+          <p>
+            Narrative-driven long-form video edit combining voiceover pacing, map callouts,
+            ambient music beds, and cinematic color grading.
+          </p>
+          <div class="project-footer">
+            <span>Multi-Track • Color Graded</span>
+            <a href="#contact" class="card-link">Discuss Edit -></a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <span class="project-cat">HTML5 • Flexbox • CSS Grid</span>
+          <h3>Responsive Personal Portfolio</h3>
+          <p>
+            A full-page responsive website built with mobile-first media queries, scalable
+            relative units, hover transitions, and keyframe animations.
+          </p>
+          <div class="project-footer">
+            <span>Web Dev Lab 3</span>
+            <a href="#top" class="card-link">Back to Top -></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT SECTION (CSS Grid: Info + Form) -->
+    <section id="contact" class="section fade-in">
+      <div class="section-header">
+        <p class="section-kicker">Get In Touch</p>
+        <h2 class="section-title">Contact Me</h2>
+      </div>
+
+      <div class="contact-wrapper">
+        <div class="contact-info card">
+          <h3>Let’s Edit Something Great</h3>
+          <p>
+            Need a video editor for your YouTube channel, reels, or brand content? Fill out
+            the form and let’s discuss your footage, style, and timeline.
+          </p>
+          <ul class="contact-list">
+            <li><strong>Name:</strong> Abhishek Gupta</li>
+            <li><strong>Role:</strong> Video Editor (Premiere Pro & After Effects)</li>
+            <li><strong>Availability:</strong> Open for Remote & Freelance Edits</li>
+          </ul>
+        </div>
+
+        <form class="contact-form card" action="#" method="post">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input id="name" name="name" type="text" placeholder="Enter your name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input id="email" name="email" type="email" placeholder="Enter your email" required />
+          </div>
+
+          <div class="form-group">
+            <label for="project-type">Project Type</label>
+            <input
+              id="project-type"
+              name="project-type"
+              type="text"
+              placeholder="e.g., YouTube Video, Reels, Motion Graphics"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Tell me about your project..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary full-width">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. FOOTER (Flexbox) -->
+  <footer class="footer">
+    <div class="footer-brand">
+      <strong>Abhishek Gupta</strong>
+      <p>Video Editor • Adobe Premiere Pro & After Effects</p>
+    </div>
+
+    <div class="footer-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#workflow">Workflow</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a href="#top">Top ↑</a>
+    </div>
+
+    <p class="footer-copy">&copy; 2026 Abhishek Gupta. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
